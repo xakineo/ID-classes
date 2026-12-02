@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ID and Class Selectors</title>
+    <style>
+      /* Element selector: имя HTML-тега без символов выбирает все такие элементы.
+         Здесь цвет текста меняется у каждого абзаца <p>. */
+      p {
+        color: #333;
+      }
+
+      /* ID selector: знак # перед именем выбирает элемент с таким же id.
+         Значение id должно быть уникальным на странице.
+         Здесь заголовок выравнивается по центру и становится синим. */
+      #title {
+        text-align: center;
+        color: blue;
+      }
+
+      /* ID selector: #suhrob выбирает элемент с id="suhrob" и задаёт ему зелёный фон. */
+      #suhrob {
+        background-color: lightgreen;
+      }
+
+      /* ID selector: #orifjon выбирает элемент с id="orifjon" и задаёт ему красный фон. */
+      #orifjon {
+        background-color: lightcoral;
+      }
+
+      /* Class selector: точка перед именем выбирает элементы с таким же class.
+         Один класс можно использовать у нескольких элементов.
+         Здесь жёлтый фон задаётся элементу с class="lorem". */
+      .lorem {
+        background-color: lightyellow;
+      }
+    </style>
+  </head>
+  <body>
+    <h2 id="title">Bugun htmlda ID va class atributlari o'rganamiz</h2>
+    <p id="orifjon">сегодня орифжон не пришел на урок</p>
+    <p id="suhrob">сегодня suhrob не пришел на урок</p>
+    <a href="./cats.html">Переход к списку котов</a>
+    <p class="lorem">Lorem ipsum dolor sit amet.</p>
+  </body>
+</html>
